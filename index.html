@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Centre d'Imagerie Médicale - Scanner, IRM, Échographie, Radiologie et Mammographie. Prenez rendez-vous en ligne.">
+    <meta name="keywords" content="imagerie médicale, scanner, IRM, radiologie, échographie, mammographie">
+    <title>Centre d'Imagerie Médicale - Accueil</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome pour les icônes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS personnalisé -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header avec navigation fixe -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="index.html" class="nav-logo">
+                <i class="fas fa-heartbeat"></i>
+                Centre d'Imagerie Médicale
+            </a>
+
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link active">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="a-propos.html" class="nav-link">À propos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="services.html" class="nav-link">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="equipe.html" class="nav-link">Équipe</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact.html" class="nav-link">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="rendez-vous.html" class="nav-link nav-cta">Prendre RDV</a>
+                    </li>
+                </ul>
+                <div class="nav-close" id="nav-close">
+                    <i class="fas fa-times"></i>
+                </div>
+            </div>
+
+            <div class="nav-toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Section Hero -->
+    <section class="hero">
+        <div class="hero-container container">
+            <div class="hero-content fade-in">
+                <h1 class="hero-title">Votre santé est notre priorité</h1>
+                <p class="hero-description">
+                    Centre d'excellence en imagerie médicale avec équipements de dernière génération
+                    et équipe médicale hautement qualifiée.
+                </p>
+                <div class="hero-buttons">
+                    <a href="rendez-vous.html" class="btn btn-primary">
+                        <i class="fas fa-calendar-check"></i>
+                        Prendre rendez-vous
+                    </a>
+                    <a href="services.html" class="btn btn-secondary">
+                        <i class="fas fa-stethoscope"></i>
+                        Nos services
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Présentation -->
+    <section class="about-preview section">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2 class="section-title">Bienvenue au Centre d'Imagerie Médicale</h2>
+                <p class="section-subtitle">
+                    Plus de 20 ans d'excellence au service de votre santé
+                </p>
+            </div>
+
+            <div class="about-preview-content">
+                <div class="about-preview-text fade-in">
+                    <p>
+                        Notre centre d'imagerie médicale est équipé des technologies les plus avancées 
+                        pour garantir des diagnostics précis et rapides. Nous offrons une gamme complète 
+                        de services d'imagerie médicale dans un environnement confortable et accueillant.
+                    </p>
+                    <p>
+                        Notre équipe de radiologues expérimentés et de techniciens qualifiés s'engage 
+                        à fournir des soins de la plus haute qualité avec professionnalisme et empathie.
+                    </p>
+                    <a href="a-propos.html" class="btn btn-outline">En savoir plus</a>
+                </div>
+                <div class="about-preview-stats fade-in">
+                    <div class="stat-card">
+                        <i class="fas fa-user-md stat-icon"></i>
+                        <h3 class="stat-number">15+</h3>
+                        <p class="stat-label">Professionnels de santé</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-users stat-icon"></i>
+                        <h3 class="stat-number">50 000+</h3>
+                        <p class="stat-label">Patients satisfaits</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-award stat-icon"></i>
+                        <h3 class="stat-number">20+</h3>
+                        <p class="stat-label">Années d'expérience</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Services -->
+    <section class="services-preview section section-gray">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2 class="section-title">Nos Services d'Imagerie</h2>
+                <p class="section-subtitle">
+                    Technologies de pointe pour des diagnostics précis
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1: Scanner -->
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <i class="fas fa-x-ray"></i>
+                    </div>
+                    <h3 class="service-title">Scanner (CT-Scan)</h3>
+                    <p class="service-description">
+                        Imagerie par tomodensitométrie pour des examens rapides et détaillés 
+                        de tous les organes et structures du corps.
+                    </p>
+                    <a href="services.html#scanner" class="service-link">
+                        En savoir plus <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Service 2: IRM -->
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3 class="service-title">IRM</h3>
+                    <p class="service-description">
+                        Imagerie par résonance magnétique de haute précision pour l'analyse 
+                        détaillée des tissus mous, cerveau et système nerveux.
+                    </p>
+                    <a href="services.html#irm" class="service-link">
+                        En savoir plus <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Service 3: Échographie -->
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <i class="fas fa-heart-pulse"></i>
+                    </div>
+                    <h3 class="service-title">Échographie</h3>
+                    <p class="service-description">
+                        Examens échographiques non invasifs pour l'exploration des organes 
+                        abdominaux, cardiovasculaires et obstétriques.
+                    </p>
+                    <a href="services.html#echographie" class="service-link">
+                        En savoir plus <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Service 4: Radiologie -->
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <i class="fas fa-radiation"></i>
+                    </div>
+                    <h3 class="service-title">Radiologie</h3>
+                    <p class="service-description">
+                        Radiographies numériques standard pour l'examen des os, 
+                        thorax, abdomen et autres structures anatomiques.
+                    </p>
+                    <a href="services.html#radiologie" class="service-link">
+                        En savoir plus <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Service 5: Mammographie -->
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <i class="fas fa-ribbon"></i>
+                    </div>
+                    <h3 class="service-title">Mammographie</h3>
+                    <p class="service-description">
+                        Dépistage et diagnostic précoce du cancer du sein avec 
+                        mammographie numérique de dernière génération.
+                    </p>
+                    <a href="services.html#mammographie" class="service-link">
+                        En savoir plus <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Service 6: Consultation -->
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <i class="fas fa-user-doctor"></i>
+                    </div>
+                    <h3 class="service-title">Consultation</h3>
+                    <p class="service-description">
+                        Consultation avec nos radiologues pour l'interprétation détaillée 
+                        de vos examens et conseils médicaux personnalisés.
+                    </p>
+                    <a href="services.html#consultation" class="service-link">
+                        En savoir plus <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Pourquoi nous choisir -->
+    <section class="why-us section">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2 class="section-title">Pourquoi nous choisir ?</h2>
+                <p class="section-subtitle">
+                    L'excellence médicale à votre service
+                </p>
+            </div>
+
+            <div class="why-us-grid">
+                <div class="why-card fade-in">
+                    <div class="why-icon">
+                        <i class="fas fa-microscope"></i>
+                    </div>
+                    <h3 class="why-title">Équipements de pointe</h3>
+                    <p class="why-description">
+                        Technologies médicales dernière génération pour des diagnostics précis et fiables.
+                    </p>
+                </div>
+
+                <div class="why-card fade-in">
+                    <div class="why-icon">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <h3 class="why-title">Équipe expérimentée</h3>
+                    <p class="why-description">
+                        Radiologues et techniciens hautement qualifiés avec années d'expertise.
+                    </p>
+                </div>
+
+                <div class="why-card fade-in">
+                    <div class="why-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3 class="why-title">Résultats rapides</h3>
+                    <p class="why-description">
+                        Délais courts pour vos examens et comptes-rendus disponibles rapidement.
+                    </p>
+                </div>
+
+                <div class="why-card fade-in">
+                    <div class="why-icon">
+                        <i class="fas fa-hand-holding-medical"></i>
+                    </div>
+                    <h3 class="why-title">Soins personnalisés</h3>
+                    <p class="why-description">
+                        Approche humaine et bienveillante pour votre confort et bien-être.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Call to Action -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content fade-in">
+                <h2 class="cta-title">Prêt à prendre rendez-vous ?</h2>
+                <p class="cta-description">
+                    Réservez votre examen d'imagerie en ligne en quelques clics. 
+                    Notre équipe vous accueille du lundi au samedi.
+                </p>
+                <a href="rendez-vous.html" class="btn btn-white">
+                    <i class="fas fa-calendar-check"></i>
+                    Prendre rendez-vous maintenant
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Colonne 1: À propos -->
+                <div class="footer-column">
+                    <h3 class="footer-title">
+                        <i class="fas fa-heartbeat"></i>
+                        Centre d'Imagerie Médicale
+                    </h3>
+                    <p class="footer-description">
+                        Votre partenaire santé de confiance pour tous vos examens d'imagerie médicale.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Colonne 2: Liens rapides -->
+                <div class="footer-column">
+                    <h4 class="footer-heading">Liens rapides</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="a-propos.html">À propos</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="equipe.html">Équipe médicale</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Colonne 3: Services -->
+                <div class="footer-column">
+                    <h4 class="footer-heading">Nos services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html#scanner">Scanner</a></li>
+                        <li><a href="services.html#irm">IRM</a></li>
+                        <li><a href="services.html#echographie">Échographie</a></li>
+                        <li><a href="services.html#radiologie">Radiologie</a></li>
+                        <li><a href="services.html#mammographie">Mammographie</a></li>
+                    </ul>
+                </div>
+
+                <!-- Colonne 4: Contact -->
+                <div class="footer-column">
+                    <h4 class="footer-heading">Contact</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            123 Rue de la Santé, 75000 Paris
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:+33123456789">01 23 45 67 89</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:contact@imagerie-medicale.fr">contact@imagerie-medicale.fr</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-clock"></i>
+                            Lun-Sam: 8h00 - 19h00
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Centre d'Imagerie Médicale. Tous droits réservés.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Mentions légales</a>
+                    <span>|</span>
+                    <a href="#">Politique de confidentialité</a>
+                    <span>|</span>
+                    <a href="#">CGU</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
